@@ -1,0 +1,6 @@
+{
+  "name": "Document Controller & Invoice Management System",
+  "description": "نظام احترافي كامل لإدارة الفواتير والمستندات وربط الملفات للشركات والمقاولات مع سجل تاريخي وتتبع بالـ QR Code والنسخ الاحتياطي الذاتي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
